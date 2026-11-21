@@ -1,4 +1,15 @@
+![holo-search: illustrative local UOR Foundation PNG, not approved project artwork](assets/readme-banner-PLACEHOLDER.png)
+
+*Illustrative Foundation placeholder pending brand review.*
+
 # Holo Search
+
+**A browser-oriented discovery and verification front door for addressable Prism applications.** Verify the exact app bytes and declared acceptance scope before treating a fetched artifact as safe to run; browser evidence is not a universal security guarantee.
+
+[Try a known app](#try) · [Repository contents](#what-is-here) · [Rebuild page](#rebuild-the-page) · [Project status](#status) · [Verification](VERIFICATION.md)
+
+[![Verification scope](https://img.shields.io/badge/evidence-verification-718096)](VERIFICATION.md) [![MIT OR Apache-2.0](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-718096)](LICENSE-MIT)
+
 
 Search and run self-verifying Prism apps by their address.
 
